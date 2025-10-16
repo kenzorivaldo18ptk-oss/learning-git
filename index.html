@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JetWay - Flight Results</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Jet<span>Way</span></div>
+      <div class="searchbar">
+        <span class="icon">🔍</span>
+        <input type="text" placeholder="Search" aria-label="Search" />
+      </div>
+      <nav class="top-nav">
+        <a href="#">Home</a>
+        <a href="#">Flights</a>
+        <a href="#">My Booking</a>
+        <a href="#">Support</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="notifications">🔔</button>
+        <button class="icon-btn" aria-label="language">🌐</button>
+        <button class="btn btn-primary btn-small">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <!-- Search Panel -->
+    <section class="search-panel card">
+      <div class="trip-type">
+        <label class="radio-pill">
+          <input type="radio" name="trip" checked />
+          <span>One Way</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="trip" />
+          <span>Round Trip</span>
+        </label>
+      </div>
+      <div class="route-grid">
+        <div class="route from">
+          <div class="label">To</div>
+          <div class="value">Singapore <strong>SIN</strong></div>
+        </div>
+        <div class="route to">
+          <div class="label">From</div>
+          <div class="value">Jakarta <strong>CGK</strong></div>
+        </div>
+        <div class="depart-time">
+          <div class="time">11:40</div>
+          <div class="meta">Jakarta - CGK</div>
+        </div>
+        <div class="trip-line">
+          <div class="dot"></div>
+          <div class="dash"></div>
+          <div class="direct">Direct</div>
+          <div class="dash"></div>
+          <div class="dot"></div>
+          <div class="duration">1h45m</div>
+        </div>
+        <div class="arrive-time">
+          <div class="time">14:35</div>
+          <div class="meta">Singapore - SIN</div>
+        </div>
+        <div class="selectors">
+          <button class="select"><span>1 Passenger</span></button>
+          <button class="select"><span>Economy</span></button>
+          <button class="select"><span>Departure</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actions -->
+    <section class="actions-row">
+      <div class="spacer"></div>
+      <div class="actions">
+        <button class="btn btn-light">Sort ▾</button>
+        <button class="btn btn-light">Filter ▾</button>
+      </div>
+    </section>
+
+    <!-- Results List -->
+    <section class="results">
+      <!-- Flight Card Template Instances -->
+      <article class="flight card">
+        <div class="airline">
+          <div class="logo circle">🅱️</div>
+          <div class="name">Batik Air</div>
+        </div>
+        <div class="itinerary">
+          <div class="time-col">
+            <div class="time">11:40</div>
+            <div class="airport">Jakarta - CGK</div>
+          </div>
+          <div class="timeline">
+            <div class="label">Direct</div>
+            <div class="line">
+              <span class="dot"></span>
+              <span class="dash"></span>
+              <span class="plane">✈️</span>
+              <span class="dash"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="duration">1h45m</div>
+          </div>
+          <div class="time-col align-right">
+            <div class="time">14:35</div>
+            <div class="airport">Singapore - SIN</div>
+          </div>
+        </div>
+        <div class="meta-price">
+          <ul class="meta">
+            <li>2h 55min</li>
+            <li>Batik Air</li>
+            <li>ID 754 - Economy</li>
+            <li>Baggage 10 kg</li>
+          </ul>
+          <div class="price-cta">
+            <div class="price">Rp. 3.500.000</div>
+            <button class="btn btn-primary">Choose</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="flight card">
+        <div class="airline">
+          <div class="logo circle">🦁</div>
+          <div class="name">Lion Air</div>
+        </div>
+        <div class="itinerary">
+          <div class="time-col">
+            <div class="time">07:00</div>
+            <div class="airport">Jakarta - CGK</div>
+          </div>
+          <div class="timeline">
+            <div class="label">Direct</div>
+            <div class="line">
+              <span class="dot"></span>
+              <span class="dash"></span>
+              <span class="plane">✈️</span>
+              <span class="dash"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="duration">1h45m</div>
+          </div>
+          <div class="time-col align-right">
+            <div class="time">11:35</div>
+            <div class="airport">Singapore - SIN</div>
+          </div>
+        </div>
+        <div class="meta-price">
+          <ul class="meta">
+            <li>4h 35min</li>
+            <li>Lion Air</li>
+            <li>ID 643 - Economy</li>
+            <li>Baggage 7 kg</li>
+          </ul>
+          <div class="price-cta">
+            <div class="price">Rp. 2.100.000</div>
+            <button class="btn btn-primary">Choose</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="flight card">
+        <div class="airline">
+          <div class="logo circle">🦅</div>
+          <div class="name">Garuda Air</div>
+        </div>
+        <div class="itinerary">
+          <div class="time-col">
+            <div class="time">3:30</div>
+            <div class="airport">Jakarta - CGK</div>
+          </div>
+          <div class="timeline">
+            <div class="label">Direct</div>
+            <div class="line">
+              <span class="dot"></span>
+              <span class="dash"></span>
+              <span class="plane">✈️</span>
+              <span class="dash"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="duration">1h45m</div>
+          </div>
+          <div class="time-col align-right">
+            <div class="time">5:45</div>
+            <div class="airport">Singapore - SIN</div>
+          </div>
+        </div>
+        <div class="meta-price">
+          <ul class="meta">
+            <li>2h 15min</li>
+            <li>Garuda Air</li>
+            <li>ID 6203 - Premium Economy</li>
+            <li>Baggage 7 kg</li>
+          </ul>
+          <div class="price-cta">
+            <div class="price">Rp. 5.800.000</div>
+            <button class="btn btn-primary">Choose</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="flight card">
+        <div class="airline">
+          <div class="logo circle">🟢</div>
+          <div class="name">Citilink</div>
+        </div>
+        <div class="itinerary">
+          <div class="time-col">
+            <div class="time">4:50</div>
+            <div class="airport">Jakarta - CGK</div>
+          </div>
+          <div class="timeline">
+            <div class="label">Direct</div>
+            <div class="line">
+              <span class="dot"></span>
+              <span class="dash"></span>
+              <span class="plane">✈️</span>
+              <span class="dash"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="duration">1h45m</div>
+          </div>
+          <div class="time-col align-right">
+            <div class="time">6:10</div>
+            <div class="airport">Singapore - SIN</div>
+          </div>
+        </div>
+        <div class="meta-price">
+          <ul class="meta">
+            <li>1h 20min</li>
+            <li>Citilink</li>
+            <li>ID 6654 - Economy</li>
+            <li>Baggage 7 kg</li>
+          </ul>
+          <div class="price-cta">
+            <div class="price">Rp. 2.800.000</div>
+            <button class="btn btn-primary">Choose</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="flight card">
+        <div class="airline">
+          <div class="logo circle">🪷</div>
+          <div class="name">Sriwijaya Air</div>
+        </div>
+        <div class="itinerary">
+          <div class="time-col">
+            <div class="time">12:00</div>
+            <div class="airport">Jakarta - CGK</div>
+          </div>
+          <div class="timeline">
+            <div class="label">Direct</div>
+            <div class="line">
+              <span class="dot"></span>
+              <span class="dash"></span>
+              <span class="plane">✈️</span>
+              <span class="dash"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="duration">1h45m</div>
+          </div>
+          <div class="time-col align-right">
+            <div class="time">14:05</div>
+            <div class="airport">Singapore - SIN</div>
+          </div>
+        </div>
+        <div class="meta-price">
+          <ul class="meta">
+            <li>2h 05min</li>
+            <li>Sriwijaya Air</li>
+            <li>ID 7104 - Business</li>
+            <li>Baggage 20 kg</li>
+          </ul>
+          <div class="price-cta">
+            <div class="price">Rp. 11.700.000</div>
+            <button class="btn btn-primary">Choose</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2025 JetWay. Demo UI.</p>
+  </footer>
+</body>
+</html>
